@@ -1,0 +1,17 @@
+{
+  "site_type": "dashboard",
+  "generated_at": "2026-12-16T18:24:44.393631-05:00",
+  "dashboard": {
+    "tiles": [
+      "Acceptance rate this week",
+      "Answers accepted this week",
+      "Questions this week",
+      "Verdicts this week",
+      "This week's answers",
+      "Acceptance rate over time",
+      "Accepted and rejected by week"
+    ],
+    "rows": 10,
+    "live": false
+  }
+}
