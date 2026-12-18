@@ -1,6 +1,6 @@
 {
   "site_type": "dashboard",
-  "generated_at": "2026-12-16T19:42:29.547164-05:00",
+  "generated_at": "2026-12-18T09:53:16.222214-05:00",
   "dashboard": {
     "tiles": [
       "Acceptance rate this week",
@@ -11,7 +11,7 @@
       "Acceptance rate over time",
       "Accepted and rejected by week"
     ],
-    "rows": 20,
+    "rows": 30,
     "live": false
   }
 }
